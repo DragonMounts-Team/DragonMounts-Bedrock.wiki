@@ -1,0 +1,3 @@
+The Dragon Egg is a block from vanilla Minecraft, created atop the portal which forms when an Ender Dragon dies. Attempting to mine the Dragon Egg will instead teleport it to a random nearby location, so the player has to place a torch beneath it or push it with a Piston to obtain it as an item.
+
+With Dragon Mounts installed, the Dragon Egg can be crafted into an Ender Dragon Egg. It can be hatched into a mountable dragon by simply right-clicking it.
