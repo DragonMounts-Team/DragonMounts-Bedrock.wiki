@@ -1,5 +1,5 @@
 ## [Home](https://github.com/DragonMounts-Team/DragonMounts-Bedrock/wiki)
-* Dragon Eggs
+* [Dragon Eggs](https://github.com/DragonMounts-Team/DragonMounts-Bedrock/wiki/Dragon-Eggs)
 * Dragons
 * F.A.Q
 * [Credits](https://github.com/DragonMounts-Team/DragonMounts-Bedrock/wiki/Credits)
