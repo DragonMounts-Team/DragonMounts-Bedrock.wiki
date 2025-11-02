@@ -3,7 +3,7 @@ Dragon Mounts - since v1.0.0
 * [Tomanex](https://www.curseforge.com/members/tomanex/projects) - Owner; Artist
 * [SKoala](https://www.curseforge.com/members/jdsk0ala/projects) - Co-Owner; Beta Tester
 * [Grummboy2](https://mcpedl.com/user/grummboy2-productions/) - Developer; Lead Coder
-* [Myro](https://www.curseforge.com/members/myro00887/projects) - Developer
+* [Myro](https://www.curseforge.com/members/myro00887/projects) - Developer; Assistant Coder
 * [Moaswies](https://www.curseforge.com/members/moaswies/projects) - Developer; Assistant Coder
 * [BarracudaATA](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1439594-dragon-mounts-r46-wip) - Original Author of the mod
 
