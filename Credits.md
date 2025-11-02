@@ -9,8 +9,8 @@ Dragon Mounts - since v1.0.0
 
 ## Contributors (2024-Present)
 * [RosieForge](https://www.curseforge.com/members/rosieforge/projects) - Artist; Updated Dragon Keeper textures
-* [Mr Goofy](https://www.curseforge.com/members/mrngda/projects) - Ex-Developer; Old Coder
+* [Mr. Goofy](https://www.curseforge.com/members/mrngda/projects) - Ex-Developer; Old Coder
 
 Honorable Mentions
 * [LegitDragonb0y](https://mcpedl.com/user/legitdragonb0y/) - Inspiration
-* [Jujustyle7](https://mcpedl.com/user/jujustyle7/) - Inspiration
+* [JujuStyle7](https://mcpedl.com/user/jujustyle7/) - Inspiration
